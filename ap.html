@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <table border="1">
+      <label for="name" id="nom">
+        <tr>
+          <td>nom</td>
+          <td><input type="text" id="n" /></td>
+        </tr>
+        <tr>
+          <td>prenom</td>
+          <td><input type="text" id="p" /></td>
+        </tr>
+        <tr>
+          <td>anne de anissance</td>
+          <td>
+            <input type="text" id="an" /> age calcule:
+            <input type="text" id="age" />
+          </td>
+        </tr>
+        <tr>
+          <td>sexe</td>
+          <td>
+            <input type="radio" name="q" id="s1" />masculain <br />
+            <input type="radio" name="q" id="s2" />feminin
+          </td>
+        </tr>
+        <tr>
+          <td>etat civil</td>
+          <td>
+            <select name="" id="ec">
+              <option value="" choisissez letat></option>
+              <option value="">celibatere</option>
+              <option value="">marie</option>
+              <option value="">deforce</option>
+            </select>
+          </td>
+        </tr>
+        <tr>
+          <td>cin:</td>
+          <td><input type="text" id="cn" /></td>
+        </tr>
+        <tr>
+          <td>adress email</td>
+          <td><input type="text" id="adr" /></td>
+        </tr>
+        <tr>
+          <td>langue</td>
+          <td>
+            <input type="radio" name="a" id="ar" />arab
+            <input type="radio" name="a" id="fr" />francais
+            <input type="radio" name="a" id="ang" />anglais
+            <input type="radio" name="a" id="au" />autre
+          </td>
+        </tr>
+        <tr>
+          <td>login:</td>
+          <td><input type="text" id="log" /></td>
+        </tr>
+        <tr>
+          <td>mot de passe</td>
+          <td><input type="text" name="" id="mtp" /></td>
+        </tr>
+        <tr>
+          <td>confirm votre mot de passe</td>
+          <td><input type="text" id="cnf" /></td>
+        </tr>
+        <tr>
+          <td></td>
+          <td><input type="button" value="envoyer" onclick="verif()" /></td>
+        </tr>
+      </label>
+    </table>
+  </body>
+  <script src="js.js"></script>
+</html>
